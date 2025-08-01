@@ -1,0 +1,273 @@
+2025-07-29 15:08:51,425 - INFO - package: mysql.connector.plugins
+2025-07-29 15:08:51,427 - INFO - plugin_name: caching_sha2_password
+2025-07-29 15:08:51,427 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 15:16:33,011 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-07-29 15:16:38,407 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-07-29 15:16:48,858 - INFO - package: mysql.connector.plugins
+2025-07-29 15:16:48,859 - INFO - plugin_name: caching_sha2_password
+2025-07-29 15:16:48,859 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 15:19:17,148 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-07-29 15:26:02,451 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-07-29 15:26:34,519 - INFO - package: mysql.connector.plugins
+2025-07-29 15:26:34,520 - INFO - plugin_name: caching_sha2_password
+2025-07-29 15:26:34,520 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 15:31:19,450 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-07-29 15:31:27,657 - ERROR - Error loading/cleaning CSV: [Errno 2] No such file or directory: 'IMDB.csv'
+2025-07-29 15:33:10,993 - INFO - CSV loaded and cleaned successfully
+2025-07-29 15:33:11,065 - INFO - package: mysql.connector.plugins
+2025-07-29 15:33:11,066 - INFO - plugin_name: caching_sha2_password
+2025-07-29 15:33:11,066 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 15:33:21,895 - INFO - Data stored to MySQL successfully
+2025-07-29 15:38:26,044 - INFO - CSV loaded and cleaned successfully
+2025-07-29 15:38:26,149 - INFO - package: mysql.connector.plugins
+2025-07-29 15:38:26,149 - INFO - plugin_name: caching_sha2_password
+2025-07-29 15:38:26,149 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 15:38:31,479 - INFO - Data stored to MySQL successfully
+2025-07-29 15:48:39,277 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-07-29 15:48:52,121 - INFO - CSV loaded and cleaned successfully
+2025-07-29 15:48:52,194 - INFO - package: mysql.connector.plugins
+2025-07-29 15:48:52,194 - INFO - plugin_name: caching_sha2_password
+2025-07-29 15:48:52,196 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 15:48:57,441 - INFO - Data stored to MySQL successfully
+2025-07-29 15:51:18,568 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-07-29 15:51:23,220 - INFO - CSV loaded and cleaned successfully
+2025-07-29 15:51:23,279 - INFO - package: mysql.connector.plugins
+2025-07-29 15:51:23,279 - INFO - plugin_name: caching_sha2_password
+2025-07-29 15:51:23,279 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 15:51:28,491 - INFO - Data stored to MySQL successfully
+2025-07-29 15:51:43,359 - ERROR - Unexpected error: show_missing_data() missing 1 required positional argument: 'df'
+2025-07-29 15:52:37,353 - INFO - CSV loaded and cleaned successfully
+2025-07-29 15:52:37,408 - INFO - package: mysql.connector.plugins
+2025-07-29 15:52:37,409 - INFO - plugin_name: caching_sha2_password
+2025-07-29 15:52:37,409 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 15:52:42,675 - INFO - Data stored to MySQL successfully
+2025-07-29 15:56:04,828 - INFO - CSV loaded and cleaned successfully
+2025-07-29 15:56:04,894 - INFO - package: mysql.connector.plugins
+2025-07-29 15:56:04,894 - INFO - plugin_name: caching_sha2_password
+2025-07-29 15:56:04,894 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 15:56:10,724 - INFO - Data stored to MySQL successfully
+2025-07-29 15:56:14,232 - INFO - Missing data cleaned.
+2025-07-29 16:13:30,865 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-07-29 16:13:48,088 - INFO - CSV loaded and cleaned successfully
+2025-07-29 16:13:48,206 - INFO - package: mysql.connector.plugins
+2025-07-29 16:13:48,206 - INFO - plugin_name: caching_sha2_password
+2025-07-29 16:13:48,206 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 16:13:56,374 - INFO - Data stored to MySQL successfully
+2025-07-29 16:14:01,673 - INFO - Missing data cleaned.
+2025-07-29 16:15:51,766 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-07-29 16:16:01,586 - INFO - CSV loaded and cleaned successfully
+2025-07-29 16:16:01,649 - INFO - package: mysql.connector.plugins
+2025-07-29 16:16:01,649 - INFO - plugin_name: caching_sha2_password
+2025-07-29 16:16:01,649 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 16:16:10,401 - INFO - Data stored to MySQL successfully
+2025-07-29 16:16:17,819 - INFO - Missing data cleaned.
+2025-07-29 18:26:11,209 - INFO - CSV loaded and cleaned successfully
+2025-07-29 18:26:11,353 - INFO - package: mysql.connector.plugins
+2025-07-29 18:26:11,354 - INFO - plugin_name: caching_sha2_password
+2025-07-29 18:26:11,354 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-29 18:26:17,002 - INFO - Data stored to MySQL successfully
+2025-07-29 18:26:22,989 - INFO - Missing data cleaned.
+2025-07-30 09:31:54,644 - INFO - CSV loaded and cleaned successfully
+2025-07-30 09:31:54,839 - INFO - package: mysql.connector.plugins
+2025-07-30 09:31:54,839 - INFO - plugin_name: caching_sha2_password
+2025-07-30 09:31:54,840 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-30 09:32:00,043 - INFO - Data stored to MySQL successfully
+2025-07-30 09:32:07,934 - INFO - Missing data cleaned.
+2025-07-30 09:35:32,431 - INFO - CSV loaded and cleaned successfully
+2025-07-30 09:35:32,498 - INFO - package: mysql.connector.plugins
+2025-07-30 09:35:32,498 - INFO - plugin_name: caching_sha2_password
+2025-07-30 09:35:32,498 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-30 09:35:37,473 - INFO - Data stored to MySQL successfully
+2025-07-30 09:35:43,913 - INFO - Missing data cleaned.
+2025-07-30 09:40:35,275 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-07-30 09:40:43,774 - INFO - CSV loaded and cleaned successfully
+2025-07-30 09:40:43,936 - INFO - package: mysql.connector.plugins
+2025-07-30 09:40:43,936 - INFO - plugin_name: caching_sha2_password
+2025-07-30 09:40:43,936 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-30 09:40:48,919 - INFO - Data stored to MySQL successfully
+2025-07-30 09:40:55,383 - INFO - Missing data cleaned.
+2025-07-30 09:43:04,241 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-07-30 09:43:26,370 - ERROR - Unexpected error: name 'visualize_rating_distribution' is not defined
+2025-07-30 09:44:23,022 - INFO - CSV loaded and cleaned successfully
+2025-07-30 09:44:23,086 - INFO - package: mysql.connector.plugins
+2025-07-30 09:44:23,086 - INFO - plugin_name: caching_sha2_password
+2025-07-30 09:44:23,086 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-30 09:44:27,846 - INFO - Data stored to MySQL successfully
+2025-07-30 09:44:34,934 - INFO - Missing data cleaned.
+2025-07-30 09:50:20,646 - INFO - CSV loaded and cleaned successfully
+2025-07-30 09:50:20,702 - INFO - package: mysql.connector.plugins
+2025-07-30 09:50:20,702 - INFO - plugin_name: caching_sha2_password
+2025-07-30 09:50:20,702 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-30 09:50:25,142 - INFO - Data stored to MySQL successfully
+2025-07-30 09:50:31,209 - INFO - Missing data cleaned.
+2025-07-30 15:51:24,834 - INFO - CSV loaded and cleaned successfully
+2025-07-30 15:51:24,998 - INFO - package: mysql.connector.plugins
+2025-07-30 15:51:24,999 - INFO - plugin_name: caching_sha2_password
+2025-07-30 15:51:24,999 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-07-30 15:51:29,390 - INFO - Data stored to MySQL successfully
+2025-07-30 15:51:36,074 - INFO - Missing data cleaned.
+2025-08-01 09:01:39,293 - INFO - CSV loaded and cleaned successfully
+2025-08-01 09:01:39,479 - INFO - package: mysql.connector.plugins
+2025-08-01 09:01:39,479 - INFO - plugin_name: caching_sha2_password
+2025-08-01 09:01:39,479 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 09:01:49,599 - INFO - Data stored to MySQL successfully
+2025-08-01 09:02:07,658 - INFO - Missing data cleaned.
+2025-08-01 16:16:03,252 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:16:03,405 - INFO - package: mysql.connector.plugins
+2025-08-01 16:16:03,405 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:16:03,405 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:16:07,227 - INFO - Data stored to MySQL successfully
+2025-08-01 16:16:13,543 - INFO - Missing data cleaned.
+2025-08-01 16:17:02,657 - ERROR - Unexpected error: No module named 'openpyxl'
+2025-08-01 16:18:23,716 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:18:23,773 - INFO - package: mysql.connector.plugins
+2025-08-01 16:18:23,773 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:18:23,773 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:18:28,052 - INFO - Data stored to MySQL successfully
+2025-08-01 16:18:34,838 - INFO - Missing data cleaned.
+2025-08-01 16:20:01,659 - ERROR - Unexpected error: invalid literal for int() with base 10: ''
+2025-08-01 16:23:08,820 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:23:08,945 - INFO - package: mysql.connector.plugins
+2025-08-01 16:23:08,946 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:23:08,946 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:23:12,684 - INFO - Data stored to MySQL successfully
+2025-08-01 16:23:15,032 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:23:15,087 - INFO - package: mysql.connector.plugins
+2025-08-01 16:23:15,087 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:23:15,087 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:23:18,596 - INFO - Data stored to MySQL successfully
+2025-08-01 16:23:25,105 - INFO - Missing data cleaned.
+2025-08-01 16:23:41,825 - ERROR - Unexpected error: NDFrame.to_excel() got an unexpected keyword argument 'compression'
+2025-08-01 16:25:13,588 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:25:13,634 - INFO - package: mysql.connector.plugins
+2025-08-01 16:25:13,635 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:25:13,635 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:25:17,134 - INFO - Data stored to MySQL successfully
+2025-08-01 16:25:23,914 - INFO - Missing data cleaned.
+2025-08-01 16:26:20,705 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:26:20,757 - INFO - package: mysql.connector.plugins
+2025-08-01 16:26:20,758 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:26:20,758 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:26:24,407 - INFO - Data stored to MySQL successfully
+2025-08-01 16:26:31,300 - INFO - Missing data cleaned.
+2025-08-01 16:29:14,386 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:29:14,534 - INFO - package: mysql.connector.plugins
+2025-08-01 16:29:14,534 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:29:14,535 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:29:25,569 - INFO - Data stored to MySQL successfully
+2025-08-01 16:29:40,601 - INFO - Missing data cleaned.
+2025-08-01 16:33:22,480 - ERROR - Unexpected error: view_latest_movies() missing 1 required positional argument: 'df'
+2025-08-01 16:34:53,382 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:34:53,500 - INFO - package: mysql.connector.plugins
+2025-08-01 16:34:53,500 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:34:53,500 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:35:04,769 - INFO - Data stored to MySQL successfully
+2025-08-01 16:35:18,513 - INFO - Missing data cleaned.
+2025-08-01 16:35:36,460 - ERROR - Unexpected error: Execution failed on sql '
+        SELECT title, rating 
+        FROM imdb_shows 
+        WHERE rating IS NOT NULL 
+        GROUP BY title 
+        ORDER BY rating DESC 
+        LIMIT 10
+    ': 1055 (42000): Expression #2 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'imdb.imdb_shows.rating' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+2025-08-01 16:39:09,606 - WARNING - Director search failed: No movies found for that director.
+2025-08-01 16:39:09,615 - ERROR - Unexpected error: invalid literal for int() with base 10: ''
+2025-08-01 16:41:13,860 - ERROR - Unexpected error: Execution failed on sql '
+        SELECT title, votes 
+        FROM imdb_shows 
+        WHERE votes IS NOT NULL 
+        GROUP BY title 
+        ORDER BY votes DESC 
+        LIMIT 10
+    ': 1055 (42000): Expression #2 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'imdb.imdb_shows.votes' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+2025-08-01 16:44:32,029 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:44:32,181 - INFO - package: mysql.connector.plugins
+2025-08-01 16:44:32,181 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:44:32,182 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:44:43,514 - INFO - Data stored to MySQL successfully
+2025-08-01 16:44:57,563 - INFO - Missing data cleaned.
+2025-08-01 16:45:52,528 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-08-01 16:46:00,404 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:46:00,526 - INFO - package: mysql.connector.plugins
+2025-08-01 16:46:00,526 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:46:00,526 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:46:11,488 - INFO - Data stored to MySQL successfully
+2025-08-01 16:46:27,469 - INFO - Missing data cleaned.
+2025-08-01 16:46:30,464 - ERROR - Unexpected error: Execution failed on sql '
+        SELECT title, rating
+        FROM imdb_shows AS s1
+        WHERE rating IS NOT NULL
+          AND rating = (
+              SELECT MAX(rating)
+              FROM imdb_shows AS s2
+              WHERE s2.title = s1.title
+          )
+        GROUP BY title
+        ORDER BY rating DESC
+        LIMIT 10
+    ': 1055 (42000): Expression #2 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'imdb.s1.rating' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+2025-08-01 16:47:27,598 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-08-01 16:47:29,594 - ERROR - Unexpected error: Execution failed on sql '
+        SELECT title, rating
+        FROM imdb_shows AS s1
+        WHERE rating IS NOT NULL
+          AND rating = (
+              SELECT MAX(rating)
+              FROM imdb_shows AS s2
+              WHERE s2.title = s1.title
+          )
+        GROUP BY title
+        ORDER BY rating DESC
+        LIMIT 10
+    ': 1055 (42000): Expression #2 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'imdb.s1.rating' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+2025-08-01 16:47:38,595 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:47:38,706 - INFO - package: mysql.connector.plugins
+2025-08-01 16:47:38,706 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:47:38,707 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:47:49,581 - INFO - Data stored to MySQL successfully
+2025-08-01 16:48:04,089 - INFO - Missing data cleaned.
+2025-08-01 16:51:55,781 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:51:55,918 - INFO - package: mysql.connector.plugins
+2025-08-01 16:51:55,918 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:51:55,919 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:52:06,844 - INFO - Data stored to MySQL successfully
+2025-08-01 16:52:21,309 - INFO - Missing data cleaned.
+2025-08-01 16:52:25,069 - ERROR - Unexpected error: search_by_director() takes 0 positional arguments but 1 was given
+2025-08-01 16:52:33,280 - ERROR - Unexpected error: invalid literal for int() with base 10: 'Claire Foy'
+2025-08-01 16:53:16,202 - ERROR - Unexpected error: invalid literal for int() with base 10: '"C:/Program Files/Python310/python.exe" "c:/Users/Siva Rama Yogi/Desktop/IMDB_MOVIE_ANALYSIS/main.py"'
+2025-08-01 16:54:07,173 - INFO - CSV loaded and cleaned successfully
+2025-08-01 16:54:07,318 - INFO - package: mysql.connector.plugins
+2025-08-01 16:54:07,318 - INFO - plugin_name: caching_sha2_password
+2025-08-01 16:54:07,319 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 16:54:22,129 - INFO - Data stored to MySQL successfully
+2025-08-01 16:54:40,046 - INFO - Missing data cleaned.
+2025-08-01 17:02:44,298 - ERROR - Unexpected error: Execution failed on sql '
+        SELECT title, votes 
+        FROM imdb_shows 
+        WHERE votes IS NOT NULL 
+        GROUP BY title 
+        ORDER BY votes DESC 
+        LIMIT 10
+    ': 1055 (42000): Expression #2 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'imdb.imdb_shows.votes' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+2025-08-01 21:09:05,859 - ERROR - Unexpected error: Execution failed on sql '
+        SELECT title, votes 
+        FROM imdb_shows 
+        WHERE votes IS NOT NULL 
+        GROUP BY title 
+        ORDER BY votes DESC 
+        LIMIT 10
+    ': 1055 (42000): Expression #2 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'imdb.imdb_shows.votes' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+2025-08-01 21:11:09,587 - INFO - CSV loaded and cleaned successfully
+2025-08-01 21:11:09,647 - INFO - package: mysql.connector.plugins
+2025-08-01 21:11:09,647 - INFO - plugin_name: caching_sha2_password
+2025-08-01 21:11:09,647 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 21:11:13,388 - INFO - Data stored to MySQL successfully
+2025-08-01 21:11:22,519 - INFO - Missing data cleaned.
+2025-08-01 21:12:18,798 - ERROR - Unexpected error: movies_by_duration() takes 0 positional arguments but 1 was given
+2025-08-01 21:14:38,547 - INFO - CSV loaded and cleaned successfully
+2025-08-01 21:14:38,608 - INFO - package: mysql.connector.plugins
+2025-08-01 21:14:38,608 - INFO - plugin_name: caching_sha2_password
+2025-08-01 21:14:38,608 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 21:14:42,350 - INFO - Data stored to MySQL successfully
+2025-08-01 21:14:51,034 - INFO - Missing data cleaned.
